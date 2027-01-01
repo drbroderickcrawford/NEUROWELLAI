@@ -13,3 +13,5 @@ Interpretation: pipeline validated — it detects a planted prime-position signa
 
 Files: pilot01.py, pilot01_results.json, tp53.fa
 Boundary: exploratory methods research; no claim DNA follows RH; no clinical implications.
+
+**DOI:** [10.5281/zenodo.25857327](https://doi.org/10.5281/zenodo.25857327)

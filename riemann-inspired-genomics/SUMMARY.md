@@ -8,3 +8,5 @@ Question: Do prime-indexed / spectral features reveal reproducible genomic struc
 - Pilot 03 (clean rerun): exact 20,000-base windows, zero ambiguous, 3 encodings + spectral + autocorrelation, 300 dinucleotide shuffles, BH across all 400 tests. Prime features: 1/200 survives (isolated TERT revcomp offset, q=0.049) = noise profile. Spectral: 0/80 survive. Autocorrelation: 80/120 survive (conventional local structure destroyed by shuffling).
 
 Conclusion: no reproducible prime-indexed or spectral structure beyond composition/dinucleotide organization in this panel. Negative result, rigorously established. Next only if justified: independent regions/datasets, coding vs noncoding stratification, before any tumor classification.
+
+**DOI:** [10.5281/zenodo.25857327](https://doi.org/10.5281/zenodo.25857327)
