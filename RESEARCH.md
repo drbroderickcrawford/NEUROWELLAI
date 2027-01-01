@@ -2,7 +2,7 @@
 NeuroWell AI · Zenodo portfolio
 
 ## 2027
-- **Riemann-Inspired Computational Genomics: Prime-Indexed and Spectral Features in Human Genomic Regions (Pilots 01-03)** — DOI: [10.5281/zenodo.25857327](https://doi.org/10.5281/zenodo.25857327) · Code: [riemann-inspired-genomics/](riemann-inspired-genomics/)
+- **Riemann-Inspired Computational Genomics: Prime-Indexed and Spectral Features in Human Genomic Regions (Pilots 01-03)** — DOI: [10.5281/zenodo.25857608](https://doi.org/10.5281/zenodo.25857608) · Code: [riemann-inspired-genomics/](riemann-inspired-genomics/)
 
 ## 2025
 - **Independent Genomics Pipeline Study: From Raw DNA to Disease Risk Interpretation** (Aug 17, 2025) — DOI: [10.5281/zenodo.16888352](https://doi.org/10.5281/zenodo.16888352)
