@@ -1,0 +1,102 @@
+[
+  {
+    "gene": "TP53",
+    "chrom": "17",
+    "window": [
+      7664662,
+      7684661
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "EGFR",
+    "chrom": "7",
+    "window": [
+      55105224,
+      55125223
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "PTEN",
+    "chrom": "10",
+    "window": [
+      87907284,
+      87927283
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "IDH1",
+    "chrom": "2",
+    "window": [
+      208241159,
+      208261158
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "ATRX",
+    "chrom": "X",
+    "window": [
+      77635547,
+      77655546
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "H3-3A",
+    "chrom": "1",
+    "window": [
+      226057389,
+      226077388
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "BRAF",
+    "chrom": "7",
+    "window": [
+      140812263,
+      140832262
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "NF1",
+    "chrom": "17",
+    "window": [
+      31228499,
+      31248498
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "CDKN2A",
+    "chrom": "9",
+    "window": [
+      21971112,
+      21991111
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  },
+  {
+    "gene": "TERT",
+    "chrom": "5",
+    "window": [
+      1264116,
+      1284115
+    ],
+    "raw_length": 20000,
+    "ambiguous_bases": 0
+  }
+]
